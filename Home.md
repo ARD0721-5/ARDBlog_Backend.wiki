@@ -1,6 +1,6 @@
 # Overview 
 
-A open-source Blog. (frontend)
+A open-source Blog. (backend)
 
 # Team Members
 
